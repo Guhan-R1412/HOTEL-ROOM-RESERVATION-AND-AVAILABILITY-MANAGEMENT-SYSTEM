@@ -1,0 +1,4 @@
+# Created at 2025-12-27T11:34:55.142
+Boot Manifest-JAR contains absolute paths in classpath 'W:\College\IV SEM\BEF\HOTEL-ROOM-RESERVATION-AND-AVAILABILITY-MANAGEMENT-SYSTEM\springapp\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
